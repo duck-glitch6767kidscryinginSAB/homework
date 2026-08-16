@@ -1,0 +1,6 @@
+birthday1 = str(input('What is friend ones birthday'))
+birthday2 = str(input('What is friend twos birthday'))
+birthday3 = str(input('What is friend threes birthday'))
+birthday4 = str(input('What is friend fours birthday'))
+birthday5 = str(input('What is friend fives birthday'))
+print('Friend ones birthday is:', birthday1, 'Friend twos birthday is:', birthday2, 'Friend threes birthday is:', birthday3, 'Friend fours birthday is:', birthday4, 'Friend fives birthday is:', birthday5)
